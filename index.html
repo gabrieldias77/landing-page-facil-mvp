@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cartão Fácil para frotas</title>
 <meta name="claude:search" content="Landing page de lista de espera de um cartão de crédito para empresas de ar-condicionado, elétrica e manutenção com veículos na rua. A pessoa responde sobre a frota, deixa o contato e testa um simulador de regras de gasto. Visual verde com um cartão, um aviso de compra e uma van de serviço ilustrados.">
-<meta name="description" content="Cartão de crédito em desenvolvimento para empresas com técnicos e veículos na rua. Entre na lista de espera.">
+<meta name="description" content="Cartão de crédito com garantia, em desenvolvimento, para empresas com técnicos e veículos na rua. Entre na lista de espera.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light;--y:#3ecf74;--ink:#1b1d21;--soft:#4b4f57;--line:#d5d7db;--red:#c8321e;--ok:#0b6b45}
@@ -37,7 +37,7 @@ fieldset{border:0;margin:0;padding:0}
 label{display:grid;gap:5px;font-weight:600;font-size:15px}
 input,select{width:100%;min-height:48px;padding:10px 12px;font:16px Overpass,Arial,sans-serif;border:1.5px solid #868b94;border-radius:6px;background:#fff;color:var(--ink)}
 .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;line-height:1.4}.chk input{width:22px;min-height:22px;flex:none;margin:0;padding:0;accent-color:var(--ink)}
-.hp{position:absolute;left:-9999px}.small{font-size:14px;color:var(--soft)}.err{color:var(--red);font-weight:600;font-size:15px}
+.hp{position:absolute;left:-9999px}.ok{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}.ok li::before{content:"✓";font-weight:800;margin-right:6px}.end .ok{margin-top:14px;font-size:15px}.err{color:var(--red);font-weight:600;font-size:15px}
 .back{background:none;border:0;font:600 15px Overpass,Arial,sans-serif;text-decoration:underline;min-height:44px;cursor:pointer;color:var(--ink)}
 @media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.copy .btn{display:inline-flex;align-self:start}.lead{margin:0 0 32px;width:100%}.van{margin-top:6px}}
 @media(max-width:460px){header p{display:none}}
@@ -47,7 +47,7 @@ input,select{width:100%;min-height:48px;padding:10px 12px;font:16px Overpass,Ari
 <section class="hero"><div class="in">
 <div class="copy">
 <h1>Cartão de crédito para empresas com técnicos na rua</h1>
-<p>Acabe com o reembolso de combustível e material. Você define quanto e onde cada técnico pode gastar. Lançamento em breve: entre na lista de espera.</p>
+<p>Acabe com o reembolso de combustível e material. Sua empresa deixa um valor em garantia, ele vira o limite do cartão, e você define quanto e onde cada técnico pode gastar. Lançamento em breve.</p>
 <a class="btn" href="#lista">Entrar na lista de espera</a>
 <svg class="van" viewBox="0 0 700 330" role="img" aria-label="Cartão Fácil do técnico Carlos com aviso de compra aprovada de R$ 180 no posto, ao lado de uma van de serviço abastecendo">
 <defs><clipPath id="b"><path d="M150 262V112q0-20 20-20h262q30 0 48 24l46 62 58 16q22 7 22 30v38z"/></clipPath></defs>
@@ -85,7 +85,7 @@ input,select{width:100%;min-height:48px;padding:10px 12px;font:16px Overpass,Ari
 <button class="back" type="button" id="back">Voltar</button>
 </fieldset>
 <p class="err" id="err" role="alert" hidden></p>
-<p class="small">Entrar na lista não é pedido de crédito e não tem custo.</p>
+<ul class="ok"><li>Leva cerca de 1 minuto</li><li>Sem custo</li><li>Não é pedido de crédito</li></ul>
 </form>
 <div id="done" hidden tabindex="-1"><p id="dmsg"></p></div>
 </div>
@@ -124,6 +124,24 @@ input,select{width:100%;min-height:48px;padding:10px 12px;font:16px Overpass,Ari
 </div></section>
 
 <style>
+.vs{background:#e9f9ef}.vs p{margin-top:12px}
+.vs table{width:100%;border-collapse:collapse;margin-top:32px;table-layout:fixed}.vs th,.vs td{padding:15px 14px;text-align:left;border-top:1.5px solid #bfe3cb;font-size:16px;line-height:1.35}
+.vs thead th{border:0;vertical-align:bottom}.vs th:first-child{width:28%;padding-left:0}.vs tbody th{font-weight:600}
+.vs .f{background:var(--ink);color:#fff;font-weight:800;border-color:#4b4f57}.vs thead .f small{display:block;font-weight:400;font-size:14px}
+@media(max-width:760px){.vs table,.vs tbody{display:block}.vs thead{display:none}.vs tr{display:block;border-top:1.5px solid #bfe3cb;padding:16px 0}.vs th:first-child{display:block;width:auto;border:0;padding:0 0 8px;font-size:18px}.vs td{display:flex;justify-content:space-between;gap:16px;border:0;padding:7px 12px}.vs td::before{content:attr(data-l);font-weight:400}.vs td.f{border-radius:6px;margin-top:4px}}
+</style>
+<section class="band vs"><div class="in"><h2>Por que não usar o que você já tem?</h2><p>Veja o que muda para uma empresa com técnicos na rua. O cartão Fácil está em desenvolvimento, e a coluna dele mostra o que está planejado.</p>
+<table><thead><tr><th scope="col"><span hidden>Recurso</span></th><th scope="col">Reembolso</th><th scope="col">Cartão de combustível</th><th scope="col">Cartão do banco</th><th scope="col" class="f">Cartão Fácil<small>Planejado</small></th></tr></thead><tbody>
+<tr><th scope="row">O técnico não usa o próprio dinheiro</th><td data-l="Reembolso">Não</td><td data-l="Cartão de combustível">Sim</td><td data-l="Cartão do banco">Sim</td><td data-l="Cartão Fácil (planejado)" class="f">Sim</td></tr>
+<tr><th scope="row">Combustível e material no mesmo cartão</th><td data-l="Reembolso">Não</td><td data-l="Cartão de combustível">Depende do cartão</td><td data-l="Cartão do banco">Sim</td><td data-l="Cartão Fácil (planejado)" class="f">Sim</td></tr>
+<tr><th scope="row">Limite para cada técnico</th><td data-l="Reembolso">Não</td><td data-l="Cartão de combustível">Depende do cartão</td><td data-l="Cartão do banco">Depende do banco</td><td data-l="Cartão Fácil (planejado)" class="f">Sim</td></tr>
+<tr><th scope="row">Bloqueio por tipo de gasto</th><td data-l="Reembolso">Não</td><td data-l="Cartão de combustível">Depende do cartão</td><td data-l="Cartão do banco">Depende do banco</td><td data-l="Cartão Fácil (planejado)" class="f">Sim</td></tr>
+<tr><th scope="row">Gasto ligado ao veículo</th><td data-l="Reembolso">Só anotando</td><td data-l="Cartão de combustível">Sim</td><td data-l="Cartão do banco">Depende do banco</td><td data-l="Cartão Fácil (planejado)" class="f">Sim</td></tr>
+<tr><th scope="row">Gasto ligado à ordem de serviço</th><td data-l="Reembolso">Só anotando</td><td data-l="Cartão de combustível">Em geral, não</td><td data-l="Cartão do banco">Em geral, não</td><td data-l="Cartão Fácil (planejado)" class="f">Sim</td></tr>
+<tr><th scope="row">Pede um valor em garantia</th><td data-l="Reembolso">Não</td><td data-l="Cartão de combustível">Depende do cartão</td><td data-l="Cartão do banco">Depende do banco</td><td data-l="Cartão Fácil (planejado)" class="f">Sim, e ele vira o limite</td></tr>
+</tbody></table><p style="font-size:14px">Comparação geral. Os recursos variam conforme o banco e o fornecedor do cartão.</p></div></section>
+
+<style>
 .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,5vw,72px)}
 details{border-top:1.5px solid var(--line)}summary{padding:16px 0;font-weight:600;font-size:18px;cursor:pointer}details p{padding-bottom:20px;color:var(--soft)}
 @media(max-width:760px){.faq{grid-template-columns:1fr}}
@@ -133,12 +151,13 @@ footer{background:var(--ink);color:#d6d9de;padding:36px max(5vw,16px);font-size:
 </style>
 <section class="band"><div class="in faq"><h2>Perguntas frequentes</h2><div>
 <details open><summary>O cartão já está disponível?</summary><p>Ainda não. Estamos ouvindo empresas para definir o produto. Quem entra na lista é avisado antes da abertura e pode ajudar a decidir o que vem primeiro.</p></details>
-<details><summary>É crédito ou pré-pago?</summary><p>O plano é um cartão de crédito pós-pago para CNPJ, com fatura para a empresa. A aprovação e o limite vão depender de análise de crédito.</p></details>
+<details open><summary>Como funciona o limite?</summary><p>É um cartão de crédito com garantia. A empresa deixa um valor como garantia, e esse valor define o limite. Por exemplo: R$ 5 mil em garantia, R$ 5 mil de limite para dividir entre os técnicos.</p></details>
+<details><summary>Então é um cartão pré-pago?</summary><p>Não. As compras entram em uma fatura, que a empresa paga no vencimento. O valor em garantia serve para definir o limite. As regras de uso e devolução da garantia serão informadas antes da contratação.</p></details>
 <details><summary>Quanto vai custar?</summary><p>As condições ainda estão sendo definidas. Você vai conhecer todas antes de decidir se quer o cartão.</p></details>
 <details><summary>Serve só para combustível?</summary><p>Não. A ideia é cobrir também o material e as peças que o técnico compra durante o atendimento.</p></details>
 <details><summary>Quem está por trás?</summary><p>O Fácil, sistema de ordens de serviço usado por empresas de ar-condicionado e manutenção predial.</p></details>
 </div></div></section>
-<section class="band end"><div class="in"><h2>Quantos veículos você tem na rua?</h2><a class="btn" href="#lista">Entrar na lista de espera</a></div></section>
+<section class="band end"><div class="in"><h2>Quantos veículos você tem na rua?</h2><div><a class="btn" href="#lista">Entrar na lista de espera</a><ul class="ok"><li>Leva cerca de 1 minuto</li><li>Sem custo</li><li>Não é pedido de crédito</li></ul></div></div></section>
 </main>
 <footer><div class="in" id="privacidade"><h3>Aviso de privacidade</h3>
 <p>Coletamos nome, empresa, WhatsApp e as respostas sobre sua frota para falar com você sobre o cartão e entender o interesse no produto. Registramos também de qual anúncio você veio. Não vendemos seus dados. Para consultar, corrigir ou apagar o que guardamos, escreva para <span id="mail"></span>.</p>
