@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartão Fácil para frotas</title>
+<meta name="claude:search" content="Landing page de lista de espera de um cartão de crédito para empresas de ar-condicionado, elétrica e manutenção com veículos na rua. A pessoa responde sobre a frota, deixa o contato e testa um simulador de regras de gasto. Visual verde com uma van de serviço ilustrada.">
+<meta name="description" content="Cartão de crédito em desenvolvimento para empresas com técnicos e veículos na rua. Entre na lista de espera.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--y:#3ecf74;--ink:#1b1d21;--soft:#4b4f57;--line:#d5d7db;--red:#c8321e;--ok:#0b6b45}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Overpass,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:20px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;background:var(--ink);color:#fff;border:0;border-radius:6px;font:600 17px/1.2 Overpass,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#000}.btn[disabled]{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid #1b5cff;outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--y);padding:18px max(5vw,16px) 0}header .in{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font-weight:800;font-size:27px;text-decoration:none}header p{font-size:15px;font-weight:600}
+.hero{background:var(--y);padding:clamp(26px,4vw,52px) max(5vw,16px) 0;position:relative}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);position:relative;z-index:1}
+.copy{display:flex;flex-direction:column;gap:18px}.copy>p{font-size:19px}.copy .btn{display:none}
+.hero{overflow:hidden}.lead{position:relative;z-index:1}.van{overflow:visible;display:block;width:100%;margin-top:auto}
+.lead{background:#fff;border-radius:10px;padding:clamp(20px,2.4vw,30px);align-self:start;margin-bottom:36px;box-shadow:0 10px 0 rgba(27,29,33,.16)}
+.lead h2{font-size:25px}.lead form,.lead fieldset{display:grid;gap:14px}.lead form{margin-top:16px}
+fieldset{border:0;margin:0;padding:0}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}
+input,select{width:100%;min-height:48px;padding:10px 12px;font:16px Overpass,Arial,sans-serif;border:1.5px solid #868b94;border-radius:6px;background:#fff;color:var(--ink)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;line-height:1.4}.chk input{width:22px;min-height:22px;flex:none;margin:0;padding:0;accent-color:var(--ink)}
+.hp{position:absolute;left:-9999px}.small{font-size:14px;color:var(--soft)}.err{color:var(--red);font-weight:600;font-size:15px}
+.back{background:none;border:0;font:600 15px Overpass,Arial,sans-serif;text-decoration:underline;min-height:44px;cursor:pointer;color:var(--ink)}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.copy .btn{display:inline-flex;align-self:start}.lead{margin:0 0 32px;width:100%}.van{margin-top:6px}}
+@media(max-width:460px){header p{display:none}}
+</style>
+<header><div class="in"><a class="logo" href="#topo">Fácil</a><p>Cartão em desenvolvimento, lista de espera aberta</p></div></header>
+<main id="topo">
+<section class="hero"><div class="in">
+<div class="copy">
+<h1>Cartão de crédito para empresas com técnicos na rua</h1>
+<p>Acabe com o reembolso de combustível e material. Você define quanto e onde cada técnico pode gastar. Lançamento em breve: entre na lista de espera.</p>
+<a class="btn" href="#lista">Entrar na lista de espera</a>
+<svg class="van" viewBox="0 0 700 330" role="img" aria-label="Van de serviço com escada no teto, parada ao lado de uma bomba de combustível">
+<defs><clipPath id="b"><path d="M150 262V112q0-20 20-20h262q30 0 48 24l46 62 58 16q22 7 22 30v38z"/></clipPath></defs>
+<path d="M0 266V150h60v-44h74v44h46V80h92v70h60V116h110v34h70V92h84v58h104v116z" fill="#2fb862"/>
+<rect x="-2000" y="266" width="5000" height="64" fill="#34373d"/><path d="M20 306h90M170 306h90M320 306h90M470 306h90M620 306h60" stroke="#fff" stroke-width="5"/>
+<ellipse cx="380" cy="286" rx="250" ry="9" fill="#1b1d21"/>
+<g><rect x="38" y="120" width="70" height="150" rx="7" fill="#c8321e"/><path d="M90 120h11q7 0 7 7v136q0 7-7 7H90z" fill="#98220f"/><rect x="49" y="134" width="38" height="32" rx="3" fill="#fff"/><path d="M55 145h26M55 155h17" stroke="#1b1d21" stroke-width="4"/><rect x="30" y="262" width="86" height="12" rx="2" fill="#1b1d21"/><path d="M108 150q26 2 24 38v32q0 14 12 14" fill="none" stroke="#1b1d21" stroke-width="6"/><path d="M138 226h22v14h-22z" fill="#1b1d21"/></g>
+<g stroke="#8a4b14" stroke-width="6"><path d="M176 66h262M176 82h262"/><path d="M200 66v16M236 66v16M272 66v16M308 66v16M344 66v16M380 66v16M416 66v16" stroke-width="5"/></g><path d="M210 82v12M400 82v12" stroke="#1b1d21" stroke-width="7"/>
+<g clip-path="url(#b)"><rect x="140" y="80" width="480" height="190" fill="#fff"/><rect x="140" y="214" width="480" height="60" fill="#dfe2e7"/><path d="M140 92h330v10H140z" fill="#f1f3f5"/><path d="M432 108h26q12 0 20 11l42 58h-88z" fill="#2c4a5e"/><path d="M446 108h14l-22 69h-6v-40z" fill="#5d8299"/><path d="M418 100v170M290 100v170" stroke="#b9bec6" stroke-width="3"/></g>
+<rect x="430" y="194" width="24" height="6" rx="3" fill="#6a7079"/><path d="M588 202q14 6 14 22h-20z" fill="#ffd21f" stroke="#b9bec6"/><rect x="150" y="190" width="9" height="30" fill="#c8321e"/><rect x="560" y="254" width="52" height="12" rx="5" fill="#4b4f57"/>
+<g transform="translate(222 152)" stroke="#1b5cff" stroke-width="7" stroke-linecap="round"><path d="M0-30V30M-26-15 26 15M-26 15 26-15"/></g>
+<path d="M352 122l-22 34h17l-8 28 27-38h-18z" fill="#f2a900"/>
+<g id="w"><circle cx="232" cy="262" r="34" fill="#1b1d21"/><circle cx="232" cy="262" r="17" fill="#c5cad1"/><circle cx="232" cy="262" r="5" fill="#4b4f57"/></g><use href="#w" x="292"/>
+</svg>
+</div>
+<div class="lead" id="lista">
+<h2 id="ft">Entre na lista de espera</h2>
+<form id="form" novalidate aria-labelledby="ft">
+<fieldset id="s1">
+<label for="seg">O que sua empresa faz?<select id="seg" required><option value="">Selecione</option><option>Ar-condicionado e refrigeração</option><option>Elétrica</option><option>Manutenção predial</option><option>Hidráulica</option><option>Outro serviço em campo</option></select></label>
+<label for="vei">Quantos veículos rodam pela empresa?<select id="vei" required><option value="">Selecione</option><option>Nenhum</option><option>1 a 2</option><option>3 a 5</option><option>6 a 10</option><option>11 a 30</option><option>Mais de 30</option></select></label>
+<label for="pag">Como os técnicos pagam as despesas hoje?<select id="pag" required><option value="">Selecione</option><option>Pagam do bolso e são reembolsados</option><option>Adiantamento em dinheiro ou Pix</option><option>Cartão corporativo do banco</option><option>Cartão de combustível ou frota</option><option>Conta no posto ou na loja</option></select></label>
+<label for="gas">Gasto mensal com combustível e material<select id="gas" required><option value="">Selecione</option><option>Até R$ 5 mil</option><option>R$ 5 mil a R$ 15 mil</option><option>R$ 15 mil a R$ 50 mil</option><option>Acima de R$ 50 mil</option><option>Não sei</option></select></label>
+<button class="btn" type="button" id="next">Continuar</button>
+</fieldset>
+<fieldset id="s2" hidden>
+<label for="nome">Seu nome<input id="nome" autocomplete="name" maxlength="100" required></label>
+<label for="emp">Nome da empresa<input id="emp" autocomplete="organization" maxlength="120" required></label>
+<label for="tel">WhatsApp com DDD<input id="tel" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" placeholder="(11) 90000-0000" required></label>
+<div class="hp" aria-hidden="true"><label for="site">Não preencha<input id="site" tabindex="-1" autocomplete="off"></label></div>
+<label class="chk" for="ok"><input type="checkbox" id="ok" required><span>Aceito que o Fácil fale comigo sobre o cartão e guarde meus dados conforme o <a href="#privacidade">aviso de privacidade</a>.</span></label>
+<button class="btn" id="send">Entrar na lista</button>
+<button class="back" type="button" id="back">Voltar</button>
+</fieldset>
+<p class="err" id="err" role="alert" hidden></p>
+<p class="small">Entrar na lista não é pedido de crédito e não tem custo.</p>
+</form>
+<div id="done" hidden tabindex="-1"><p id="dmsg"></p></div>
+</div>
+</div></section>
+
+<style>
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:36px}
+.cmp ol{list-style:none;margin:18px 0 0;padding:0}.cmp li{padding:14px 0;border-top:1.5px solid var(--line)}.cmp .n{color:var(--ok)}.cmp .o{color:var(--red)}
+@media(max-width:700px){.cmp{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="in">
+<h2>O que acontece com um abastecimento de R$ 180</h2>
+<div class="cmp">
+<div><h3 class="o">Com reembolso</h3><ol><li>O técnico paga do próprio bolso.</li><li>Guarda a nota, ou perde.</li><li>Alguém no escritório confere e lança na planilha.</li><li>A empresa devolve o dinheiro dias depois.</li></ol></div>
+<div><h3 class="n">Com o cartão que estamos criando</h3><ol><li>O técnico paga com o cartão da empresa.</li><li>O limite e o tipo de gasto são checados na hora.</li><li>A compra aparece com técnico, veículo e valor.</li><li>A empresa paga tudo em uma fatura.</li></ol></div>
+</div></div></section>
+
+<style>
+.sim{background:var(--ink);color:#fff}.sim p{color:#d6d9de;margin-top:12px}
+.box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);margin-top:36px}
+.sim fieldset{display:grid;gap:4px;align-content:start}.sim legend{font-weight:800;font-size:20px;padding:0;margin-bottom:10px}
+.tg{display:flex;align-items:center;gap:12px;min-height:46px;font-size:17px;font-weight:400;cursor:pointer}.tg input{width:24px;min-height:24px;flex:none;accent-color:var(--y)}
+.rg{margin-top:14px;font-size:17px}.rg input{min-height:44px;padding:0;border:0;background:none;accent-color:var(--y)}.rg b{font-size:30px;color:var(--y)}
+#buy{list-style:none;margin:0;padding:0}#buy li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:13px 0;border-top:1px solid #4b4f57}#buy span{font-size:15px;color:#c3c7ce}#buy b{text-align:right}#buy .y{color:#6fe0ac}#buy .x{color:#ff9d8c}
+@media(max-width:760px){.box{grid-template-columns:1fr}}
+</style>
+<section class="band sim"><div class="in">
+<h2>Você dá o cartão sem perder o controle</h2><p>Mude as regras e veja quais compras passariam. Simulação com compras de exemplo.</p>
+<div class="box"><fieldset><legend>Regras do cartão do técnico</legend>
+<label class="tg" for="c0"><input type="checkbox" id="c0" checked>Combustível</label>
+<label class="tg" for="c1"><input type="checkbox" id="c1" checked>Material e peças</label>
+<label class="tg" for="c2"><input type="checkbox" id="c2">Alimentação</label>
+<label class="tg" for="c3"><input type="checkbox" id="c3">Pedágio e estacionamento</label>
+<label class="rg" for="lim">Limite por compra<b id="lv">R$ 300</b><input type="range" id="lim" min="50" max="800" step="50" value="300"></label>
+</fieldset><ul id="buy" aria-live="polite"></ul></div>
+</div></section>
+
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,5vw,72px)}
+details{border-top:1.5px solid var(--line)}summary{padding:16px 0;font-weight:600;font-size:18px;cursor:pointer}details p{padding-bottom:20px;color:var(--soft)}
+@media(max-width:760px){.faq{grid-template-columns:1fr}}
+.end{background:var(--y)}.end .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+footer{background:var(--ink);color:#d6d9de;padding:36px max(5vw,16px);font-size:14px}footer h3{color:#fff;margin-bottom:8px}footer p{max-width:90ch;margin-bottom:12px}
+#ck{position:fixed;inset:auto 16px 16px;z-index:9;max-width:640px;margin:auto;background:#fff;border:2px solid var(--ink);border-radius:8px;padding:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:15px}#ck p{flex:1 1 260px}#ck .btn{min-height:44px;padding:8px 18px}
+</style>
+<section class="band"><div class="in faq"><h2>Perguntas frequentes</h2><div>
+<details open><summary>O cartão já está disponível?</summary><p>Ainda não. Estamos ouvindo empresas para definir o produto. Quem entra na lista é avisado antes da abertura e pode ajudar a decidir o que vem primeiro.</p></details>
+<details><summary>É crédito ou pré-pago?</summary><p>O plano é um cartão de crédito pós-pago para CNPJ, com fatura para a empresa. A aprovação e o limite vão depender de análise de crédito.</p></details>
+<details><summary>Quanto vai custar?</summary><p>As condições ainda estão sendo definidas. Você vai conhecer todas antes de decidir se quer o cartão.</p></details>
+<details><summary>Serve só para combustível?</summary><p>Não. A ideia é cobrir também o material e as peças que o técnico compra durante o atendimento.</p></details>
+<details><summary>Quem está por trás?</summary><p>O Fácil, sistema de ordens de serviço usado por empresas de ar-condicionado e manutenção predial.</p></details>
+</div></div></section>
+<section class="band end"><div class="in"><h2>Quantos veículos você tem na rua?</h2><a class="btn" href="#lista">Entrar na lista de espera</a></div></section>
+</main>
+<footer><div class="in" id="privacidade"><h3>Aviso de privacidade</h3>
+<p>Coletamos nome, empresa, WhatsApp e as respostas sobre sua frota para falar com você sobre o cartão e entender o interesse no produto. Registramos também de qual anúncio você veio. Não vendemos seus dados. Para consultar, corrigir ou apagar o que guardamos, escreva para <span id="mail"></span>.</p>
+<p>Produto em desenvolvimento. Esta página não é oferta de crédito. Condições, disponibilidade e aprovação sujeitas a análise.</p><p id="legal"></p></div></footer>
+<div id="ck" hidden><p>Podemos usar cookies para medir nossos anúncios?</p><button class="btn" id="cy">Aceitar</button><button class="back" id="cn">Recusar</button></div>
+
+<script>
+{
+/* ===== PREENCHA ANTES DE COLOCAR NO AR ===== */
+const CONFIG={
+  ENDPOINT:'https://script.google.com/macros/s/AKfycbwA7_bLXiELYjPqmaOdXbSYOgO0J14g3RD3FqhA8SSS5eLzrFaTZPgkyn72xVfSJqmB/exec',      // URL do Google Apps Script que grava na planilha
+  META_PIXEL:'',    // ID do pixel da Meta
+  GOOGLE_TAG:'',    // Ex.: AW-123456789
+  GOOGLE_LEAD:'',   // Ex.: AW-123456789/AbCdEf (conversão de lead)
+  EMAIL:'gabriel@facilfield.com',
+  LEGAL:''          // Razão social e CNPJ
+};
+const $=i=>document.getElementById(i),F1=['seg','vei','pag','gas'],F2=['nome','emp','tel','ok'],q=new URLSearchParams(location.search);
+$('mail').textContent=CONFIG.EMAIL;$('legal').textContent=CONFIG.LEGAL;
+let step=1,busy=false;
+const err=(m,el)=>{$('err').textContent=m||'';$('err').hidden=!m;if(el)el.focus()};
+const go=n=>{step=n;$('s1').hidden=n!==1;$('s2').hidden=n!==2;err()};
+const digits=()=>{let d=$('tel').value.replace(/\D/g,'');return d.length>11&&d.startsWith('55')?d.slice(2):d};
+const check=ids=>{for(const i of ids){const e=$(i);if(e.type==='checkbox'?!e.checked:!e.value.trim()){err(i==='ok'?'Marque o aceite para continuarmos.':'Preencha este campo para continuar: '+e.labels[0].firstChild.textContent.trim(),e);return false}}return true};
+const track=(m,g)=>{if(window.fbq&&m)fbq('track',m);if(window.gtag&&g)gtag('event','conversion',{send_to:g})};
+$('next').onclick=()=>{if(check(F1)){go(2);$('nome').focus()}};
+$('back').onclick=()=>{go(1);$('seg').focus()};
+$('form').onsubmit=async e=>{
+  e.preventDefault();if(busy)return;
+  if(step===1){$('next').click();return}
+  if(!check(F2))return;
+  if(!/^[1-9]\d{9,10}$/.test(digits()))return err('Confira o WhatsApp: precisa do DDD e do número.',$('tel'));
+  const lead={segmento:$('seg').value,veiculos:$('vei').value,pagamento_hoje:$('pag').value,gasto_mensal:$('gas').value,nome:$('nome').value.trim(),empresa:$('emp').value.trim(),whatsapp:digits(),site:$('site').value};
+  for(const k of['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid'])lead[k]=(q.get(k)||'').slice(0,300);
+  err();busy=true;$('send').disabled=true;$('send').textContent='Enviando...';
+  let ok=false;
+  if(CONFIG.ENDPOINT)try{const r=await fetch(CONFIG.ENDPOINT,{method:'POST',body:JSON.stringify(lead)});ok=(await r.json()).ok===true}catch{}
+  busy=false;$('send').disabled=false;$('send').textContent='Entrar na lista';
+  if(CONFIG.ENDPOINT&&!ok)return err('Não conseguimos enviar. Tente de novo ou escreva para '+CONFIG.EMAIL+'.');
+  $('form').reset();$('form').hidden=true;$('done').hidden=false;
+  $('ft').textContent=ok?'Você está na lista':'Prévia: nada foi enviado';
+  $('dmsg').textContent=ok?'Vamos chamar você no WhatsApp para entender como sua equipe gasta hoje. Obrigado!':'O formulário funciona, mas ainda não está ligado à planilha. Nenhum dado foi guardado.';
+  $('done').focus();if(ok)track('Lead',CONFIG.GOOGLE_LEAD);
+};
+/* Simulador */
+const buys=[['Posto, gasolina',0,180],['Loja de refrigeração, gás R-410A',1,640],['Loja elétrica, disjuntores',1,235],['Restaurante, almoço',2,42],['Estacionamento',3,25],['Posto, tanque cheio',0,320]];
+const sim=()=>{const L=+$('lim').value;$('lv').textContent='R$ '+L;$('buy').innerHTML=buys.map(([n,c,v])=>{const on=$('c'+c).checked,y=on&&v<=L;return `<li><strong>${n}</strong><b>R$ ${v}</b><span>${y?'Dentro das regras':on?'Acima do limite por compra':'Tipo de gasto bloqueado'}</span><b class="${y?'y':'x'}">${y?'Aprovada':'Recusada'}</b></li>`}).join('')};
+for(const i of['c0','c1','c2','c3','lim'])$(i).addEventListener('input',sim);sim();
+/* Medição, só com aceite */
+const load=s=>{const e=document.createElement('script');e.async=true;e.src=s;document.head.append(e)};
+const tags=()=>{
+  if(CONFIG.META_PIXEL){const n=window.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};window._fbq=n;n.push=n;n.loaded=true;n.version='2.0';n.queue=[];load('https://connect.facebook.net/en_US/fbevents.js');fbq('init',CONFIG.META_PIXEL);fbq('track','PageView')}
+  if(CONFIG.GOOGLE_TAG){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',CONFIG.GOOGLE_TAG);load('https://www.googletagmanager.com/gtag/js?id='+CONFIG.GOOGLE_TAG)}
+};
+if(CONFIG.META_PIXEL||CONFIG.GOOGLE_TAG){let c;try{c=localStorage.getItem('ck')}catch{}if(c==='s')tags();else if(!c)$('ck').hidden=false}
+const ans=v=>{try{localStorage.setItem('ck',v)}catch{}$('ck').hidden=true;if(v==='s')tags()};
+$('cy').onclick=()=>ans('s');$('cn').onclick=()=>ans('n');
+/* Mantém o que foi digitado quando a prévia é atualizada */
+const all=[...F1,...F2,'c0','c1','c2','c3','lim'],hot=window.claude?.hot;
+hot?.snapshot?.(()=>({step,v:all.map(i=>$(i).type==='checkbox'?$(i).checked:$(i).value)}));
+hot?.ready?.(d=>{if(!d?.v)return;all.forEach((i,n)=>{const e=$(i);if(e.type==='checkbox')e.checked=d.v[n];else e.value=d.v[n]});go(d.step||1);sim()});
+}
+</script>
+</body>
+</html>
